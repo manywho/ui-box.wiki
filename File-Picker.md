@@ -30,6 +30,32 @@ The Tag contains runtime information that's needed for this component to work. T
 }
 ```
 
+#### Create the Value
+
+1. If you're not already in the API tooling, click on the **Home** tab and click **API** in the left navigation bar (Tools section).
+1. In the _Start typing to select an endpoint_ input, paste the following: api/draw/1/element/value
+1. In the _Request_ text area on the left, paste the following JSON. Make sure you replace the {your client id} with the Client Id from your Box account. Click on the POST button to save the Value.
+
+```json
+{
+    "isFixed": true,
+    "isVersionless": false,
+    "access": "PRIVATE",
+    "contentType": "ContentString",
+    "contentFormat": "",
+    "defaultContentValue": "{your client id}",
+    "defaultObjectData": null,
+    "initializationOperations": null,
+    "typeElementId": null,
+    "typeElementDeveloperName": null,
+    "updateByName": false,
+    "id": "c99b903d-5d54-4606-89b2-4b8c6cc30f88",
+    "elementType": "VARIABLE",
+    "developerName": "Box: Client Id",
+    "developerSummary": ""
+}
+```
+
 ## Attributes
 
 ```json
