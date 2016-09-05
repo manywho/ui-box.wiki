@@ -17,7 +17,7 @@ The Tag contains runtime information that's needed for this component to work. T
 
 1. Click on the **Home** tab and click **API** in the left navigation bar (Tools section).
 1. In the _Start typing to select an endpoint_ input, paste the following: api/draw/1/element/tag
-1. In the _Request_ text area on the left, paste the following JSON:
+1. In the _Request_ text area on the left, paste the following JSON and click on the POST button to save the Tag.
 ```json
 {
     "contentType": "ContentString",
@@ -29,7 +29,6 @@ The Tag contains runtime information that's needed for this component to work. T
     "developerSummary": null
 }
 ```
-1. Click on the POST button to save the Tag.
 
 ## Attributes
 
