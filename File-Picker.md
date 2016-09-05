@@ -15,7 +15,7 @@ The Tag contains runtime information that's needed for this component to work. T
 #### Create the Tag
 
 1. Click on the **Home** tab and click **API** in the left navigation bar (Tools section).
-1. In the _Start typing to select an endpoint_ input, paste the following: api/draw/1/element/tag
+1. In the _Start typing to select an endpoint_ input, paste the following: **api/draw/1/element/tag**
 1. In the _Request_ text area on the left, paste the following JSON and click on the POST button to save the Tag.
 ```json
 {
@@ -32,8 +32,8 @@ The Tag contains runtime information that's needed for this component to work. T
 #### Create the Value
 
 1. If you're not already in the API tooling, click on the **Home** tab and click **API** in the left navigation bar (Tools section).
-1. In the _Start typing to select an endpoint_ input, paste the following: api/draw/1/element/value
-1. In the _Request_ text area on the left, paste the following JSON. Make sure you replace the {your client id} with the Client Id from your Box account. Click on the POST button to save the Value.
+1. In the _Start typing to select an endpoint_ input, paste the following: **api/draw/1/element/value**
+1. In the _Request_ text area on the left, paste the following JSON. Make sure you replace the **{your client id}** with the Client Id from your Box account. Click on the **POST** button to save the Value.
 
 ```json
 {
