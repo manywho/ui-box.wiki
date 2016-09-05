@@ -1,15 +1,15 @@
 The ManyWho Drawing tool does not yet support custom components directly, however, you can still work with custom components by working with the metadata. To get this component to work, there are three parts:
 
 1. **Tag**: containing runtime information needed for the component to work.
-1. **Attributes**: metadata that makes sure the component works just as you want it to.
 1. **Component**: the base component configuration for storing data back to your Flow.
+1. **Attributes**: metadata that makes sure the component works just as you want it to.
 
-### Pre-requisites
+## Pre-requisites
 
 1. You have installed the Box Service: https://github.com/manywho/service-box/wiki
 1. You have a Value of Type: File (for the sake of these instructions, the Value is named: File)
 
-### Tag
+## Tag
 
 The Tag contains runtime information that's needed for this component to work. This component needs the client_id from Box to work. As a result, we create a Tag and an associated Value to make this work.
 
@@ -56,7 +56,42 @@ The Tag contains runtime information that's needed for this component to work. T
 }
 ```
 
+## Component
+
+At this point, we have the re-usable Tag and a Value that holds the Box Client Id needed for the component to function. The next step is to create the component in a Page Layout. For the purpose of these instructions, it is assumed you know how to build a Page Layout in ManyWho.
+
+As the ManyWho Drawing tool does not directly support custom components, we can use a 'similar' component and then change the configuration. In this case, the _Input_ component should be used.
+
+1. Drag a _Input_ component into your Page Layout.
+1. Enter a **Name** for the component.
+1. For the _Save the selection made by the user to_, select the Value: **File / ID**
+1. Save the component.
+1. Click on the Save button in the right navigation bar to Save the Page Layout.
+1. In the right navigation bar, click on the Edit Metadata.
+1. In the presented JSON metadata, find your component.
+1. For the _componentType_ property, change the value from _input_ to: **box_select**
+1. For the _valueElementValueBindingReferenceId_ property, delete the line for: **typeElementPropertyId**
+1. For the _tags_ property, change it as follows:
+```json
+"tags": [
+    {
+        "valueElementToReferenceId": {
+            "id": "c99b903d-5d54-4606-89b2-4b8c6cc30f88",
+            "typeElementPropertyId": null,
+            "command": ""
+        },
+        "tagElementId": "989d0e9f-27b2-464d-8ae0-aff2eed03a4b"
+    }
+]
+```
+
+Click on the **Save** button when done.
+
+The component is now all set. The selected File will be stored into your File Value. The Box Client Id will also be passed to the Box component so it can authenticate properly.
+
 ## Attributes
+
+
 
 ```json
 "attributes": {
