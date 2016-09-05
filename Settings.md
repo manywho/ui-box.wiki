@@ -52,9 +52,9 @@ Change the code to add custom resources as follows:
 var manywho = {
     cdnUrl: 'https://assets.manywho.com',
     customResources: [
-        'https://s3.amazonaws.com/files-manywho-com/**{your tenant id}**/box-select.js',
-        'https://s3.amazonaws.com/files-manywho-com/**{your tenant id}**/box-view.js',
-        'https://s3.amazonaws.com/files-manywho-com/**{your tenant id}**/box-embed.js'
+        'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-select.js',
+        'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-view.js',
+        'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-embed.js'
     ],
     initialize: function () {
 
