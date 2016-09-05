@@ -93,23 +93,4 @@ The component is now all set. The Box Shared Link will determine the folder that
 
 ## Attributes
 
-```json
-"attributes": {
-  "borderless": false,
-  "striped": false,
-  "radio": false,
-  "outcomes": "icons",
-  "classes": ".myclass1 .myclass2",
-  "pagination": false,
-  "paginationSize": 10
-}
-```
-
-Key | Value | Description
---- | ----- | -----------
-borderless | true or false | Removes all vertical borders, removes `table-bordered` class
-striped | true or false | Adds a background color to every other row, adds the `table-striped` class
-radio | true or false | Adds an extra column at the beginning of the table with a radio button input for each row. Multi-select tables will display checkboxes.
-classes | strings | Custom class names that will be added to the `table-container` element
-pagination | true or false | Enable pagination if the table is bound to a list of items
-paginationSize | number | Set the number of items displayed on each "page" of this table. Set to zero to display all items (if supported by the Service the table is loading data from)
+The attributes for this component follow the customization parameters listed in the Box documentation here: https://docs.box.com/docs/box-embed. For example, if you want to set the sort the files, you simply create an attribute called **_sort_** and set the value to **_name_**.
