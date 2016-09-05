@@ -8,6 +8,6 @@ HTML5 Player
 
 ### Components
 
-* [Content](Content Component)
-* [File Upload](File Upload Component)
-* [Hidden](Hidden Component)
+* [File Picker](File Picker)
+* [Embed](Embed)
+* [Viewer](Viewer)
