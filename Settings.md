@@ -29,46 +29,48 @@ You should now see the full UI/Player code. This code is the complete UI framewo
 Find the script that looks like this:
 
 ```javascript
-        var manywho = {
-            cdnUrl: 'https://assets.manywho.com',
-            initialize: function () {
+var manywho = {
+    cdnUrl: 'https://assets.manywho.com',
+    initialize: function () {
 
-                var queryParameters = manywho.utils.parseQueryString(window.location.search.substring(1));
+        var queryParameters = manywho.utils.parseQueryString(window.location.search.substring(1));
 
-                manywho.settings.initialize({
-                    adminTenantId: 'da497693-4d02-45db-bc08-8ea16d2ccbdf',
-                    playerUrl: [ location.protocol, '//', location.host, location.pathname ].join(''),
-                    joinUrl: [ location.protocol, '//', location.host, location.pathname ].join('')
-                });
+        manywho.settings.initialize({
+            adminTenantId: 'da497693-4d02-45db-bc08-8ea16d2ccbdf',
+            playerUrl: [ location.protocol, '//', location.host, location.pathname ].join(''),
+            joinUrl: [ location.protocol, '//', location.host, location.pathname ].join('')
+        });
 
-                // Code continues...
-            }
-        };
+        // Code continues...
+    }
+};
 ```
 
 Change the code to add custom resources as follows:
 
 ```javascript
-        var manywho = {
-            cdnUrl: 'https://assets.manywho.com',
-            customResources: [
-                'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-select.js',
-                'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-view.js',
-                'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-embed.js'
-            ],
-            initialize: function () {
+var manywho = {
+    cdnUrl: 'https://assets.manywho.com',
+    customResources: [
+        'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-select.js',
+        'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-view.js',
+        'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-embed.js'
+    ],
+    initialize: function () {
 
-                var queryParameters = manywho.utils.parseQueryString(window.location.search.substring(1));
+        var queryParameters = manywho.utils.parseQueryString(window.location.search.substring(1));
 
-                manywho.settings.initialize({
-                    adminTenantId: 'da497693-4d02-45db-bc08-8ea16d2ccbdf',
-                    playerUrl: [ location.protocol, '//', location.host, location.pathname ].join(''),
-                    joinUrl: [ location.protocol, '//', location.host, location.pathname ].join('')
-                });
+        manywho.settings.initialize({
+            adminTenantId: 'da497693-4d02-45db-bc08-8ea16d2ccbdf',
+            playerUrl: [ location.protocol, '//', location.host, location.pathname ].join(''),
+            joinUrl: [ location.protocol, '//', location.host, location.pathname ].join('')
+        });
 
-                // Code continues...
-            }
-        };
+        // Code continues...
+    }
+};
 ```
 
-Replace the {your tenant id} with the tenant identifier you copied 
+Replace the {your tenant id} with the tenant identifier you copied in step 7 above.
+
+You're all set. You can now use these Box components in your Flows. Make sure you check out the Components section for configuration information on each component.
