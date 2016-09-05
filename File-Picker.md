@@ -1,8 +1,7 @@
-The ManyWho Drawing tool does not yet support custom components directly, however, you can still work with custom components by working with the metadata. To get this component to work, there are three parts:
+The ManyWho Drawing tool does not yet support custom components directly, however, you can still work with custom components by working with the metadata. To get this component to work, there are two parts:
 
 1. **Tag**: containing runtime information needed for the component to work.
 1. **Component**: the base component configuration for storing data back to your Flow.
-1. **Attributes**: metadata that makes sure the component works just as you want it to.
 
 ## Pre-requisites
 
@@ -88,28 +87,3 @@ As the ManyWho Drawing tool does not directly support custom components, we can 
 Click on the **Save** button when done.
 
 The component is now all set. The selected File will be stored into your File Value. The Box Client Id will also be passed to the Box component so it can authenticate properly.
-
-## Attributes
-
-
-
-```json
-"attributes": {
-  "borderless": false,
-  "striped": false,
-  "radio": false,
-  "outcomes": "icons",
-  "classes": ".myclass1 .myclass2",
-  "pagination": false,
-  "paginationSize": 10
-}
-```
-
-Key | Value | Description
---- | ----- | -----------
-borderless | true or false | Removes all vertical borders, removes `table-bordered` class
-striped | true or false | Adds a background color to every other row, adds the `table-striped` class
-radio | true or false | Adds an extra column at the beginning of the table with a radio button input for each row. Multi-select tables will display checkboxes.
-classes | strings | Custom class names that will be added to the `table-container` element
-pagination | true or false | Enable pagination if the table is bound to a list of items
-paginationSize | number | Set the number of items displayed on each "page" of this table. Set to zero to display all items (if supported by the Service the table is loading data from)
