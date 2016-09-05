@@ -52,9 +52,9 @@ Change the code to add custom resources as follows:
 var manywho = {
     cdnUrl: 'https://assets.manywho.com',
     customResources: [
-        'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-select.js',
-        'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-view.js',
-        'https://s3.amazonaws.com/files-manywho-com/{your tenant id}/box-embed.js'
+        'https://s3.amazonaws.com/files-manywho-com/**{your tenant id}**/box-select.js',
+        'https://s3.amazonaws.com/files-manywho-com/**{your tenant id}**/box-view.js',
+        'https://s3.amazonaws.com/files-manywho-com/**{your tenant id}**/box-embed.js'
     ],
     initialize: function () {
 
@@ -71,6 +71,6 @@ var manywho = {
 };
 ```
 
-Replace the {your tenant id} with the tenant identifier you copied in step 7 above.
+Replace the **{your tenant id}** with the tenant identifier you copied in step 7 above.
 
 You're all set. You can now use these Box components in your Flows. Make sure you check out the Components section for configuration information on each component.
